@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Setup Go
         uses: actions/setup-go@v6
@@ -34,7 +34,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout pigo
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           path: pigo
 
@@ -43,7 +43,7 @@ jobs:
         run: echo "sha=$(cat pigo/docs/parity/pico.ref)" >> "$GITHUB_OUTPUT"
 
       - name: Checkout Pico
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: picocms/Pico
           ref: ${{ steps.picoref.outputs.sha }}
